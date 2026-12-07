@@ -37,7 +37,7 @@ I enjoy building practical software applications and exploring how technology ca
 A responsive multi-page business website featuring service information, project galleries, and a contact form.
 
 - Technologies: HTML, CSS, JavaScript
-- [Live Website](https://alpha-painting-group.netlify.app)
+- [Live Website](https://alpha-painting-group.pages.dev/)
 - [Source Code](https://github.com/shahid-maker-blip/alpha-painting-group)
 
 **2. BizPilot – Smart Business Management System**
