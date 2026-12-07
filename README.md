@@ -2,45 +2,72 @@
 
 ### IT Graduate | Aspiring Software Developer
 
-I'm an IT graduate interested in software development, web technologies, databases, and AI-powered applications. I enjoy building practical projects, learning new technologies, and improving my development skills through hands-on experience.
+I enjoy building practical software applications and exploring how technology can solve real-world problems. My interests include software development, web technologies, databases, and AI-powered applications.
+
+---
 
 ### 🛠️ Technical Skills
 
-- **Languages:** C++, Python, HTML, CSS, JavaScript
-- **Backend:** FastAPI
-- **Databases:** SQLite, SQL
-- **Tools:** Git, GitHub, CMake, VS Code
-- **Currently Learning:** React and modern web development
+**Programming Languages**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Web Development & Backend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Databases & Tools**
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+
+---
 
 ### 🚀 Featured Projects
 
 **1. Alpha Painting Group**
-- A responsive multi-page business website.
-- Built with HTML, CSS, and JavaScript.
-- Live Website: https://alpha-painting-group.netlify.app
-- Repository: https://github.com/shahid-maker-blip/alpha-painting-group
+
+A responsive multi-page business website featuring service information, project galleries, and a contact form.
+
+- Technologies: HTML, CSS, JavaScript
+- [Live Website](https://alpha-painting-group.netlify.app)
+- [Source Code](https://github.com/shahid-maker-blip/alpha-painting-group)
 
 **2. BizPilot – Smart Business Management System**
-- A desktop application built with C++ and SQLite.
-- Includes customer management, quotations, invoices, and payment tracking.
+
+A desktop application designed to manage customers, quotations, invoices, and payments.
+
+- Technologies: C++, SQLite, Dear ImGui
 
 **3. DocuMind AI – Document Intelligence**
-- A desktop document management application.
-- Built using C++, Dear ImGui, SQLite, and a Python AI service.
-- Uses local AI to summarize and work with documents.
 
-### 🌱 Currently Working On
+A desktop document management application with document extraction and AI-powered summarization.
 
-- Improving my Python and backend development skills.
-- Learning React and modern frontend development.
-- Exploring AI integration and automation.
-- Building practical software projects.
-
-### 📫 Connect With Me
-
-- **LinkedIn:** https://www.linkedin.com/in/shahidraza30
-- **GitHub:** https://github.com/shahid-maker-blip
+- Technologies: C++, Python, FastAPI, SQLite, Dear ImGui, Ollama
 
 ---
 
-*Always learning, building, and looking for opportunities to grow as a developer.*
+### 📚 Currently Learning
+
+- React and modern frontend development
+- Improving Python and backend development
+- Building applications with APIs
+- AI integration and automation
+
+---
+
+### 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahidraza30)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahid-maker-blip)
+
+---
+
+*Always learning, building, and improving through practical experience.*
