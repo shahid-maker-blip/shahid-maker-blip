@@ -31,28 +31,45 @@ I enjoy building practical software applications and exploring how technology ca
 ---
 
 ### 🚀 Featured Projects
+1. Alpha Painting Group
 
-**1. Alpha Painting Group**
+A responsive business website featuring service information, project galleries, and contact functionality.
 
-A responsive multi-page business website featuring service information, project galleries, and a contact form.
+Technologies: React, TypeScript, HTML, CSS
 
-- Technologies: HTML, CSS, JavaScript
-- [Live Website](https://alpha-painting-group.pages.dev/)
-- [Source Code](https://github.com/shahid-maker-blip/alpha-painting-group)
+Live Website
 
-**2. BizPilot – Smart Business Management System**
+Source Code
+
+2. Jahan Logistics – Logistics Management Platform
+
+A full-stack logistics platform featuring customer accounts, shipment tracking, and management tools.
+
+Technologies: React, TypeScript, Python, FastAPI, PostgreSQL, REST APIs
+
+Live Website
+
+Source Code
+
+3. InsightAI – AI-Powered Document Analysis
+
+An AI-powered web application that processes documents and generates summaries and useful insights.
+
+Technologies: Python, FastAPI, SQLite, JavaScript, Ollama
+
+Source Code
+
+4. BizPilot – Smart Business Management System
 
 A desktop application designed to manage customers, quotations, invoices, and payments.
 
-- Technologies: C++, SQLite, Dear ImGui
+Technologies: C++, SQLite, Dear ImGui
 
-**3. DocuMind AI – Document Intelligence**
+5. DocuMind AI – Document Intelligence
 
 A desktop document management application with document extraction and AI-powered summarization.
 
-- Technologies: C++, Python, FastAPI, SQLite, Dear ImGui, Ollama
-
----
+Technologies: C++, Python, FastAPI, SQLite, Dear ImGui, Ollama---
 
 ### 📚 Currently Learning
 
