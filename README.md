@@ -31,46 +31,41 @@ I enjoy building practical software applications and exploring how technology ca
 ---
 
 ### 🚀 Featured Projects
-1. Alpha Painting Group
 
-A responsive business website featuring service information, project galleries, and contact functionality.
+### 🚀 Featured Projects
 
-Technologies: React, TypeScript, HTML, CSS
+**1. Alpha Painting Group**
 
-Live Website
+A responsive business website featuring services, project galleries, and contact functionality.
 
-Source Code
+- Technologies: React, TypeScript, HTML, CSS
+- <a href="https://alpha-painting-group.pages.dev/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/alpha-painting-group">Source Code</a>
 
-2. Jahan Logistics – Logistics Management Platform
+**2. Jahan Logistics – Logistics Management Platform**
 
 A full-stack logistics platform featuring customer accounts, shipment tracking, and management tools.
 
-Technologies: React, TypeScript, Python, FastAPI, PostgreSQL, REST APIs
+- Technologies: React, TypeScript, Python, FastAPI, PostgreSQL
+- <a href="https://jahan-logistics.pages.dev/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/jahan-logistics">Source Code</a>
 
-Live Website
+**3. InsightAI – AI-Powered Document Analysis**
 
-Source Code
+An AI-powered web application for document processing, summarization, and insights.
 
-3. InsightAI – AI-Powered Document Analysis
+- Technologies: Python, FastAPI, SQLite, JavaScript, Ollama
+- <a href="https://github.com/shahid-maker-blip/InsightAI">Source Code</a>
 
-An AI-powered web application that processes documents and generates summaries and useful insights.
+**4. BizPilot – Smart Business Management System**
 
-Technologies: Python, FastAPI, SQLite, JavaScript, Ollama
+A desktop application for managing customers, quotations, invoices, and payments.
 
-Source Code
+- Technologies: C++, SQLite, Dear ImGui
 
-4. BizPilot – Smart Business Management System
+**5. DocuMind AI – Document Intelligence**
 
-A desktop application designed to manage customers, quotations, invoices, and payments.
+A desktop application for document management, text extraction, and AI-powered summarization.
 
-Technologies: C++, SQLite, Dear ImGui
-
-5. DocuMind AI – Document Intelligence
-
-A desktop document management application with document extraction and AI-powered summarization.
-
-Technologies: C++, Python, FastAPI, SQLite, Dear ImGui, Ollama---
-
+- Technologies: C++, Python, FastAPI, SQLite, Dear ImGui, Ollama
 ### 📚 Currently Learning
 
 - React and modern frontend development
