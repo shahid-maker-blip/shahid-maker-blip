@@ -32,8 +32,6 @@ I enjoy building practical software applications and exploring how technology ca
 
 ### 🚀 Featured Projects
 
-### 🚀 Featured Projects
-
 **1. Alpha Painting Group**
 
 A responsive business website featuring services, project galleries, and contact functionality.
