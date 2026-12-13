@@ -58,7 +58,7 @@ An elegant online boutique for ready-to-wear, pret and formal clothing. It inclu
 An AI-powered web application for document processing, summarization, and insights.
 
 - Technologies: Python, FastAPI, SQLite, JavaScript, Ollama
-- <a href="https://github.com/shahid-maker-blip/InsightAI">Source Code</a>
+- <a href="https://insight-ai-one-blush.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/InsightAI">Source Code</a>
 
 **5. BizPilot – Smart Business Management System**
 
