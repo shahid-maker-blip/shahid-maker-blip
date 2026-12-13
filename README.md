@@ -41,29 +41,39 @@ A responsive business website featuring services, project galleries, and contact
 
 **2. Jahan Logistics – Logistics Management Platform**
 
-A full-stack logistics platform featuring customer accounts, shipment tracking, and management tools.
+A full-stack logistics platform with customer sign-up and login, live shipment tracking, customer and admin dashboards, and quote requests delivered by email.
 
-- Technologies: React, TypeScript, Python, FastAPI, PostgreSQL
-- <a href="https://jahan-logistics.pages.dev/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/jahan-logistics">Source Code</a>
+- Technologies: React, TypeScript, Python, FastAPI, PostgreSQL (Neon), Vercel
+- <a href="https://jahan-logistics-web.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/jahan-logistics">Source Code</a>
 
-**3. InsightAI – AI-Powered Document Analysis**
+**3. AQS Atelier – Boutique Clothing Store**
+
+An elegant online boutique for ready-to-wear, pret and formal clothing. It includes a filterable collection with search, a shopping bag and checkout, customer accounts, and an admin panel for products, photos and orders.
+
+- Technologies: HTML, CSS, JavaScript, Python, FastAPI, Supabase (PostgreSQL & Storage), Vercel
+- <a href="https://aqs-atelier.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/aqs-atelier">Source Code</a>
+
+**4. InsightAI – AI-Powered Document Analysis**
 
 An AI-powered web application for document processing, summarization, and insights.
 
 - Technologies: Python, FastAPI, SQLite, JavaScript, Ollama
 - <a href="https://github.com/shahid-maker-blip/InsightAI">Source Code</a>
 
-**4. BizPilot – Smart Business Management System**
+**5. BizPilot – Smart Business Management System**
 
 A desktop application for managing customers, quotations, invoices, and payments.
 
 - Technologies: C++, SQLite, Dear ImGui
 
-**5. DocuMind AI – Document Intelligence**
+**6. DocuMind AI – Document Intelligence**
 
 A desktop application for document management, text extraction, and AI-powered summarization.
 
 - Technologies: C++, Python, FastAPI, SQLite, Dear ImGui, Ollama
+
+---
+
 ### 📚 Currently Learning
 
 - React and modern frontend development
