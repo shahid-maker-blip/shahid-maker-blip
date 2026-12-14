@@ -55,9 +55,9 @@ An elegant online boutique for ready-to-wear, pret and formal clothing. It inclu
 
 **4. InsightAI – AI-Powered Document Analysis**
 
-An AI-powered web application for document processing, summarization, and insights.
+An AI-powered web app: upload PDF, DOCX or TXT files, get AI summaries, ask questions about a document, and export summaries to TXT, DOCX or PDF.
 
-- Technologies: Python, FastAPI, SQLite, JavaScript, Ollama
+- Technologies: Python, FastAPI, SQLAlchemy, PostgreSQL (Neon), Groq API (GPT-OSS 120B), JavaScript, HTML/CSS, pypdf, python-docx, ReportLab, Vercel
 - <a href="https://insight-ai-one-blush.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/InsightAI">Source Code</a>
 
 **5. BizPilot – Smart Business Management System**
