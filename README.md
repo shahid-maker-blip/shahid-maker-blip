@@ -6,6 +6,17 @@ I enjoy building practical software applications and exploring how technology ca
 
 ---
 
+### 🌐 My Portfolio
+
+You can see my projects, work experience and skills, and contact me, on my website.
+
+<a href="https://shahid-raza-portfolio-ten.vercel.app/"><img src="https://raw.githubusercontent.com/shahid-maker-blip/shahid-raza-portfolio/main/docs/home.jpg" alt="Shahid Raza portfolio home page" width="700"></a>
+
+- Technologies: HTML, CSS, JavaScript, GSAP ScrollTrigger, Vercel
+- <a href="https://shahid-raza-portfolio-ten.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/shahid-raza-portfolio">Source Code</a>
+
+---
+
 ### 🛠️ Technical Skills
 
 **Programming Languages**
@@ -85,6 +96,7 @@ A desktop application for document management, text extraction, and AI-powered s
 
 ### 🤝 Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0C1C24?style=for-the-badge&logo=vercel&logoColor=white)](https://shahid-raza-portfolio-ten.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahidraza30)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahid-maker-blip)
 
