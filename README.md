@@ -43,41 +43,55 @@ You can see my projects, work experience and skills, and contact me, on my websi
 
 ### 🚀 Featured Projects
 
-**1. Alpha Painting Group**
+**1. IssueDesk – Support Ticket Portal**
+
+A support portal where customers report problems as tickets and agents reply and move each one from Open to Pending to Closed. It includes login for users and agents, ticket priorities, search and filters, and password reset by email.
+
+- Technologies: MongoDB, Express, React, Node.js, JWT, Vercel
+- <a href="https://issuedesk-delta.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/issuedesk">Source Code</a>
+
+**2. Foliofy – Free Portfolio Builder**
+
+A free website where anyone can make a portfolio and get their own link to put on a CV. It has 30 themes, can fill in details from an uploaded CV, and supports English and Urdu.
+
+- Technologies: HTML, CSS, JavaScript, GSAP, Node.js (Vercel Functions), Supabase (PostgreSQL)
+- <a href="https://foliofy-alpha.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/foliofy">Source Code</a>
+
+**3. Alpha Painting Group**
 
 A responsive business website featuring services, project galleries, and contact functionality.
 
 - Technologies: React, TypeScript, HTML, CSS
 - <a href="https://alpha-painting-group.pages.dev/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/alpha-painting-group">Source Code</a>
 
-**2. Jahan Logistics – Logistics Management Platform**
+**4. Jahan Logistics – Logistics Management Platform**
 
 A full-stack logistics platform with customer sign-up and login, live shipment tracking, customer and admin dashboards, and quote requests delivered by email.
 
 - Technologies: React, TypeScript, Python, FastAPI, PostgreSQL (Neon), Vercel
 - <a href="https://jahan-logistics-web.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/jahan-logistics">Source Code</a>
 
-**3. AQS Atelier – Boutique Clothing Store**
+**5. AQS Atelier – Boutique Clothing Store**
 
 An elegant online boutique for ready-to-wear, pret and formal clothing. It includes a filterable collection with search, a shopping bag and checkout, customer accounts, and an admin panel for products, photos and orders.
 
 - Technologies: HTML, CSS, JavaScript, Python, FastAPI, Supabase (PostgreSQL & Storage), Vercel
 - <a href="https://aqs-atelier.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/aqs-atelier">Source Code</a>
 
-**4. InsightAI – AI-Powered Document Analysis**
+**6. InsightAI – AI-Powered Document Analysis**
 
 An AI-powered web app: upload PDF, DOCX or TXT files, get AI summaries, ask questions about a document, and export summaries to TXT, DOCX or PDF.
 
 - Technologies: Python, FastAPI, SQLAlchemy, PostgreSQL (Neon), Groq API (GPT-OSS 120B), JavaScript, HTML/CSS, pypdf, python-docx, ReportLab, Vercel
 - <a href="https://insight-ai-one-blush.vercel.app/">Live Website</a> | <a href="https://github.com/shahid-maker-blip/InsightAI">Source Code</a>
 
-**5. BizPilot – Smart Business Management System**
+**7. BizPilot – Smart Business Management System**
 
 A desktop application for managing customers, quotations, invoices, and payments.
 
 - Technologies: C++, SQLite, Dear ImGui
 
-**6. DocuMind AI – Document Intelligence**
+**8. DocuMind AI – Document Intelligence**
 
 A desktop application for document management, text extraction, and AI-powered summarization.
 
